@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+.env.local
+
+# Maven / Java / IDE
+backend/target/
+*.iml
+.idea/
+.vscode/
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/**/build/
+*.apk
+*.aab

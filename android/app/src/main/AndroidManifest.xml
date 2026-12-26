@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:label="Đi Đâu Vi Vu"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DiDauViVu"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.auth.RegisterActivity" />
+        <activity android:name=".ui.MainActivity" />
+        <activity android:name=".ui.ai.AiPlannerActivity" />
+        <activity android:name=".ui.ai.AiChatActivity" />
+        <activity android:name=".ui.trip.TripListActivity" />
+        <activity android:name=".ui.trip.TripDetailActivity" />
+        <activity android:name=".ui.trip.TripMapActivity" />
+        <activity android:name=".ui.trip.BudgetChecklistActivity" />
+    </application>
+</manifest>

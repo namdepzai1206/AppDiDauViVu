@@ -1,0 +1,64 @@
+plugins {
+    id("com.android.application")
+}
+
+android {
+    namespace = "com.didauvivu"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "com.didauvivu"
+        minSdk = 24
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.0"
+
+        // Emulator accesses host localhost via 10.0.2.2
+        buildConfigField("String", "BASE_URL", "\"http://10.0.2.2:8080/\"")
+        buildConfigField("String", "WS_URL", "\"ws://10.0.2.2:8080/ws\"")
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding = true
+        buildConfig = true
+    }
+}
+
+dependencies {
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("com.google.android.material:material:1.12.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+
+    // MVVM Lifecycle
+    implementation("androidx.lifecycle:lifecycle-viewmodel:2.8.4")
+    implementation("androidx.lifecycle:lifecycle-livedata:2.8.4")
+
+    // Room Database (Offline-first Single Source of Truth)
+    implementation("androidx.room:room-runtime:2.6.1")
+    annotationProcessor("androidx.room:room-compiler:2.6.1")
+
+    // Retrofit2 + OkHttp (REST + pure OkHttp WebSocket STOMP)
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+
+    // MapLibre GL Native (free vector maps, no API key required) & Location
+    implementation("org.maplibre.gl:android-sdk:11.8.0")
+    implementation("com.google.android.gms:play-services-location:21.3.0")
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Apple Style Reference Color Tokens -->
+    <color name="gallery_white">#FFFFFF</color>
+    <color name="studio_mist">#F5F5F7</color>
+    <color name="paper_frost">#FAFAFC</color>
+    <color name="hairline_silver">#D6D6D6</color>
+    <color name="control_gray">#E6E6E8</color>
+    <color name="ink">#1D1D1F</color>
+    <color name="slate">#707070</color>
+    <color name="steel">#86868B</color>
+    <color name="apple_blue">#0066CC</color>
+    <color name="pricing_blue">#0071E3</color>
+    <color name="launch_orange">#B64400</color>
+
+    <!-- Semantic App Colors -->
+    <color name="user_bubble_bg">#EBF3FC</color>
+    <color name="offline_bg">#FFF3CD</color>
+    <color name="offline_ink">#856404</color>
+    <color name="danger_red">#C62828</color>
+</resources>
